@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: ai_intergration_session03
+  ai:
+    openai:
+      base-url: https://openrouter.ai/api/v1
+      api-key: ${OPENROUTER_API_KEY:${OPEN_ROUTER_API_KEY:}}
+      chat:
+        model: google/gemini-2.5-flash
+        temperature: 0.3
